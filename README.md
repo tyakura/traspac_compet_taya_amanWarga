@@ -1,0 +1,1 @@
+# traspac_compet_taya_amanWarga
